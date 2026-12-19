@@ -65,16 +65,21 @@ My contact information is listed above if you'd like to reach out! 📫
 </h3>
 
 ###
+<h2 align="center">🚀 Featured Projects</h2>
 
-<h2 align="left">🚀 Featured Projects</h2>
+<h3 align="center">🎓 Final Project (TCC - SENAI)</h3>
 
-| Project | Description | Stack |
-|---|---|---|
-| [Modbus_WebSocket](https://github.com/Urubu-Card/Modbus_WebSocket) | Reads PLC data via **Modbus** and streams it in real time with **WebSocket** | Python · Modbus · WebSocket |
-| [APIs](https://github.com/Urubu-Card/APIs) | API consumption with Python and an interactive **Streamlit** interface | Python · Streamlit |
-| [Intrumentacao_Data](https://github.com/Urubu-Card/Intrumentacao_Data) | Instrumentation data project developed at SENAI | Python |
-| [Analise_Financeira](https://github.com/Urubu-Card/Analise_Financeira) | Financial data analysis with Python | Python |
-| [Streamlit_Documentation](https://github.com/Urubu-Card/Streamlit_Documentation) | Streamlit documentation translated into Portuguese | Python · Streamlit |
+<div align="center">
+<a href="https://github.com/Urubu-Card/FluidMES"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Urubu-Card&repo=FluidMES&bg_color=161b22&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff&border_color=30363d&border_radius=10&description_lines_count=2" alt="FluidMES" /></a>
+</div>
+
+<h3 align="center">🛠️ Other Projects</h3>
+
+<div align="center">
+<a href="https://github.com/Urubu-Card/Modbus_WebSocket"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Urubu-Card&repo=Modbus_WebSocket&bg_color=161b22&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff&border_color=30363d&border_radius=10&description_lines_count=2" alt="Modbus_WebSocket" /></a><img width="10" /><a href="https://github.com/Urubu-Card/APIs"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Urubu-Card&repo=APIs&bg_color=161b22&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff&border_color=30363d&border_radius=10&description_lines_count=2" alt="APIs" /></a>
+<br><br>
+<a href="https://github.com/Urubu-Card/Intrumentacao_Data"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Urubu-Card&repo=Intrumentacao_Data&bg_color=161b22&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff&border_color=30363d&border_radius=10&description_lines_count=2" alt="Intrumentacao_Data" /></a><img width="10" /><a href="https://github.com/Urubu-Card/Analise_Financeira"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Urubu-Card&repo=Analise_Financeira&bg_color=161b22&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff&border_color=30363d&border_radius=10&description_lines_count=2" alt="Analise_Financeira" /></a>
+</div>
 
 ###
 
