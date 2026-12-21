@@ -1,7 +1,7 @@
 <h1 align="center">🦅 What's Up? I'm Eduardo</h1>
 
 <p align="center">
-  <b>Backend Developer Student</b> · Python · Django · Industrial Automation
+  <b>Backend Developer Student</b> · Python · Django · Industrial Automation · REST APIs
   <br>
   📍 Mauá - SP, Brazil
 </p>
@@ -56,12 +56,11 @@
 ###
 
 <h3 align="left">
-🎓 I'm studying <b>Systems Analysis and Development</b> at <b>USCS</b> (Universidade Municipal de São Caetano do Sul).<br>
-🏭 I previously studied at <b>SENAI Jairo Candido</b>, where I worked with <b>industrial automation</b> and <b>instrumentation</b>.<br>
-🐍 Python is my favorite language. I focus on <b>backend</b>, <b>APIs</b> and <b>Django</b>, and I'm always learning new technologies.<br>
-🔌 I enjoy connecting software with the industrial world: <b>Modbus, PLCs and WebSocket</b>.<br>
-💼 <b>Open to internship opportunities</b> in development, support or IT!<br><br>
-My contact information is listed above if you'd like to reach out! 📫
+🎓 Studying <b>Systems Analysis and Development</b> at <b>USCS</b> (Universidade Municipal de São Caetano do Sul)<br>
+🛠️ Completed the <b>Systems Development</b> technical course at <b>SENAI</b><br>
+🐍 Python is my favorite language, and I focus on <b>backend</b>, <b>APIs</b> and <b>data</b><br>
+⚡ I've built real-time apps with <b>WebSocket</b>, including one that reads live data from industrial controllers (PLCs)<br>
+💼 <b>Open to internship opportunities</b> in development, data or IT support
 </h3>
 
 ###
